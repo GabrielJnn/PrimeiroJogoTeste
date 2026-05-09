@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cnmqy1r6j0lpf"]
+
+[ext_resource type="Script" uid="uid://cbrv7baaqin30" path="res://Alvo.cs" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://cys4xsf8f28is" path="res://icon.svg" id="2_epypp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
+size = Vector2(125, 126)
+
+[node name="Node2D" type="Node2D" unique_id=1689566948]
+
+[node name="alvo" type="Area2D" parent="." unique_id=1889058230]
+script = ExtResource("1_0e48y")
+
+[node name="Sprite2D" type="Sprite2D" parent="alvo" unique_id=967175480]
+texture = ExtResource("2_epypp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="alvo" unique_id=651446033]
+position = Vector2(-0.5, 1)
+shape = SubResource("RectangleShape2D_0hol4")
+
+[connection signal="input_event" from="alvo" to="alvo" method="_on_input_event"]

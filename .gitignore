@@ -1,0 +1,17 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Mono / C# specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# C# / .NET / MSBuild
+.vs/
+.vscode/
+bin/
+obj/
+*.csproj.user
+*.suo
+*.sln.docstates
